@@ -2,7 +2,7 @@
 # Resolve transitives, scan and rerun all numerical checks in a fresh venv.
 -r requirements.txt
 torch==2.13.0
-transformers==5.15.0
+transformers==5.25.0
 safetensors==0.8.0
 # Transformers 5.15.0 declares tokenizers>=0.22.0,<=0.23.0; PyPI has no
 # non-prerelease 0.23.0 artifact, so use the newest published compatible final.
